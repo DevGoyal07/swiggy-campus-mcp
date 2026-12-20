@@ -1,0 +1,1 @@
+ALTER TABLE `students` ADD `ingested_calendar_json` text;

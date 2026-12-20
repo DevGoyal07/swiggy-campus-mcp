@@ -1,0 +1,137 @@
+{
+  "id": "default_iitm",
+  "campus_name": "IIT Madras",
+  "lat": 12.9915,
+  "lng": 80.2337,
+  "active_day": { "day_offset": 0 },
+  "timezone": "Asia/Kolkata",
+  "active_calendar_event": {
+    "name": "CS6015 Quiz 2",
+    "type": "QUIZ",
+    "starts_at": { "day_offset": 0, "time_ist": "19:00", "roll_if_past": true },
+    "tag": "exam_fuel",
+    "note": "Drives the Quiz Night / Exam Fuel scenario: concierge should lean INSTAMART (energy drinks, coffee, snacks)."
+  },
+  "sample_timetable": {
+    "_note": "What the SIMULATED timetable upload finds. No real file is read.",
+    "file_name": "sample-timetable.ics",
+    "events": [
+      { "name": "CS6015 Quiz 2", "type": "QUIZ", "tag": "exam_fuel", "starts_at": { "day_offset": 0, "time_ist": "19:00", "roll_if_past": true } },
+      { "name": "MA2040 Quiz 1", "type": "QUIZ", "tag": "exam_fuel", "starts_at": { "day_offset": 2, "time_ist": "09:00" } },
+      { "name": "EE2001 Quiz 2", "type": "QUIZ", "tag": "exam_fuel", "starts_at": { "day_offset": 3, "time_ist": "14:00" } },
+      { "name": "CS6015 End-sem", "type": "EXAM", "tag": "exam_fuel", "starts_at": { "day_offset": 5, "time_ist": "09:00" } }
+    ]
+  },
+  "academic_calendar": [
+    { "name": "CS6015 Quiz 2", "type": "QUIZ", "day_offset": 0, "tag": "exam_fuel" },
+    { "name": "End-sem exams begin", "type": "EXAM", "day_offset": 4, "tag": "exam_fuel" },
+    { "name": "Saarang (cultural fest)", "type": "FEST", "day_offset": 21, "tag": "fest_rush" },
+    { "name": "Shaastra (technical fest)", "type": "FEST", "day_offset": 16, "tag": "fest_rush" }
+  ],
+  "mess_menu_json": {
+    "_note": "Sample data, not the real mess menu. days[0] is today, days[1] tomorrow. Mess Radar calls a lunch or dinner weak when none of its dishes is in main_dishes; add one to today's Himalaya lunch to see the quiet path. The student's own mess has a whole week; the others have today only.",
+    "main_dishes": ["Chana masala", "Rajma", "Egg curry", "Chicken curry", "Paneer butter masala", "Veg biryani", "Dal makhani", "Gobi manchurian", "Kadai paneer"],
+    "messes": [
+      {
+        "id": "himalaya",
+        "name": "Himalaya Mess",
+        "zones": ["Himalaya"],
+        "days": [
+          {
+            "breakfast": ["Idli", "Sambar", "Coconut chutney", "Tea / Coffee"],
+            "lunch": ["Steamed rice", "Sambar", "Cabbage poriyal", "Rasam", "Curd", "Pickle"],
+            "snacks": ["Sundal", "Tea / Coffee"],
+            "dinner": ["Chapati", "Chana masala", "Jeera rice", "Dal tadka", "Banana"]
+          },
+          {
+            "breakfast": ["Pongal", "Vada", "Sambar", "Tea / Coffee"],
+            "lunch": ["Steamed rice", "Rajma", "Beans poriyal", "Rasam", "Curd"],
+            "snacks": ["Samosa", "Tea / Coffee"],
+            "dinner": ["Chapati", "Egg curry", "Steamed rice", "Dal tadka"]
+          },
+          {
+            "breakfast": ["Poori", "Potato masala", "Tea / Coffee"],
+            "lunch": ["Steamed rice", "Vatha kuzhambu", "Beetroot poriyal", "Rasam", "Buttermilk"],
+            "snacks": ["Biscuits", "Tea / Coffee"],
+            "dinner": ["Veg pulao", "Paneer butter masala", "Raita"]
+          },
+          {
+            "breakfast": ["Dosa", "Sambar", "Tomato chutney", "Tea / Coffee"],
+            "lunch": ["Lemon rice", "Curd rice", "Potato fry", "Appalam"],
+            "snacks": ["Bajji", "Tea / Coffee"],
+            "dinner": ["Chapati", "Mixed veg kurma", "Steamed rice", "Rasam"]
+          },
+          {
+            "breakfast": ["Upma", "Coconut chutney", "Boiled egg", "Tea / Coffee"],
+            "lunch": ["Steamed rice", "Sambar", "Chicken curry", "Curd", "Pickle"],
+            "snacks": ["Sundal", "Tea / Coffee"],
+            "dinner": ["Idli", "Vegetable kurma", "Coconut chutney"]
+          },
+          {
+            "breakfast": ["Bread", "Jam", "Boiled egg", "Tea / Coffee"],
+            "lunch": ["Veg biryani", "Raita", "Potato chips"],
+            "snacks": ["Bonda", "Tea / Coffee"],
+            "dinner": ["Chapati", "Dal makhani", "Jeera rice", "Salad"]
+          },
+          {
+            "breakfast": ["Masala dosa", "Sambar", "Tea / Coffee"],
+            "lunch": ["Steamed rice", "Paneer butter masala", "Dal tadka", "Curd", "Payasam"],
+            "snacks": ["Cake", "Tea / Coffee"],
+            "dinner": ["Fried rice", "Gobi manchurian", "Tomato soup"]
+          }
+        ]
+      },
+      {
+        "id": "vindhya",
+        "name": "Vindhya Mess",
+        "zones": [],
+        "days": [
+          {
+            "breakfast": ["Dosa", "Sambar", "Tea / Coffee"],
+            "lunch": ["Steamed rice", "Rajma", "Carrot poriyal", "Rasam", "Curd"],
+            "snacks": ["Samosa", "Tea / Coffee"],
+            "dinner": ["Chapati", "Egg curry", "Steamed rice", "Salad"]
+          }
+        ]
+      },
+      {
+        "id": "sarayu",
+        "name": "Sarayu Mess",
+        "zones": ["Sarayu"],
+        "days": [
+          {
+            "breakfast": ["Poori", "Potato masala", "Tea / Coffee"],
+            "lunch": ["Veg pulao", "Kadai paneer", "Raita", "Salad"],
+            "snacks": ["Sundal", "Tea / Coffee"],
+            "dinner": ["Chapati", "Dal tadka", "Beans poriyal", "Curd rice"]
+          }
+        ]
+      }
+    ]
+  },
+  "hostels": [
+    { "id": "jamuna", "name": "Jamuna", "floors": 4, "zone": "Himalaya", "drop_point_id": "dp_jamuna_gate", "gender": "MEN" },
+    { "id": "ganga", "name": "Ganga", "floors": 4, "zone": "Himalaya", "drop_point_id": "dp_ganga_gate", "gender": "MEN" },
+    { "id": "godavari", "name": "Godavari", "floors": 4, "zone": "Himalaya", "drop_point_id": "dp_godavari_gate", "gender": "MEN" },
+    { "id": "cauvery", "name": "Cauvery", "floors": 3, "zone": "Himalaya", "drop_point_id": "dp_cauvery_gate", "gender": "MEN" },
+    { "id": "narmada", "name": "Narmada", "floors": 4, "zone": "Himalaya", "drop_point_id": "dp_narmada_gate", "gender": "MEN" },
+    { "id": "tapti", "name": "Tapti", "floors": 4, "zone": "Himalaya", "drop_point_id": "dp_tapti_gate", "gender": "MEN" },
+    { "id": "sharavati", "name": "Sharavati", "floors": 4, "zone": "Sarayu", "drop_point_id": "dp_sharavati_gate", "gender": "WOMEN" },
+    { "id": "sindhu", "name": "Sindhu", "floors": 5, "zone": "Sarayu", "drop_point_id": "dp_sindhu_gate", "gender": "WOMEN" }
+  ],
+  "drop_points": [
+    { "id": "dp_jamuna_gate", "hostel_id": "jamuna", "label": "Jamuna entrance" },
+    { "id": "dp_ganga_gate", "hostel_id": "ganga", "label": "Ganga entrance" },
+    { "id": "dp_godavari_gate", "hostel_id": "godavari", "label": "Godavari entrance" },
+    { "id": "dp_cauvery_gate", "hostel_id": "cauvery", "label": "Cauvery entrance" },
+    { "id": "dp_narmada_gate", "hostel_id": "narmada", "label": "Narmada entrance" },
+    { "id": "dp_tapti_gate", "hostel_id": "tapti", "label": "Tapti entrance" },
+    { "id": "dp_sharavati_gate", "hostel_id": "sharavati", "label": "Sharavati entrance" },
+    { "id": "dp_sindhu_gate", "hostel_id": "sindhu", "label": "Sindhu entrance" }
+  ],
+  "lockers": [
+    { "id": "locker_main_gate", "name": "Main Gate Smart Locker", "near": "IITM Main Gate (Sardar Patel Rd)", "slots": 24 },
+    { "id": "locker_himalaya", "name": "Himalaya Mess Locker", "near": "Himalaya Mess", "slots": 16 },
+    { "id": "locker_sarayu", "name": "Sarayu Zone Locker", "near": "Sarayu women's hostels", "slots": 16 }
+  ]
+}

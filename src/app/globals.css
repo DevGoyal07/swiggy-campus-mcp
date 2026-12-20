@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+
+:root {
+  --swiggy-orange: #fc8019;
+  --swiggy-orange-deep: #ff5200;
+  --swiggy-ink: #02060c;
+  --swiggy-ink-2: #3d4152;
+  --swiggy-ink-3: #696b79; /* A little darker than Swiggy's #7E808C so captions survive video compression. */
+  --swiggy-bg: #ffffff;
+  --swiggy-bg-soft: #f2f2f7;
+  --swiggy-card: #ffffff;
+  --swiggy-rating-green: #1ba672;
+  --swiggy-offer-green-bg: #1ba672;
+  --swiggy-offer-green-fg: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: var(--swiggy-orange);
+  --color-brand-deep: var(--swiggy-orange-deep);
+  --color-ink: var(--swiggy-ink);
+  --color-ink-2: var(--swiggy-ink-2);
+  --color-ink-3: var(--swiggy-ink-3);
+  --color-soft: var(--swiggy-bg-soft);
+  --color-green: var(--swiggy-rating-green);
+  --radius-card: 20px;
+  --color-edge: #e6e6ee;
+  --shadow-card: 0 0 0 1px rgba(40, 44, 63, 0.05), 0 1px 4px rgba(40, 44, 63, 0.07), 0 6px 20px rgba(40, 44, 63, 0.09);
+}
+
+body {
+  background: var(--swiggy-bg-soft);
+  color: var(--swiggy-ink);
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--swiggy-ink);
+  outline-offset: 2px;
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes rider-across {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+@keyframes confetti {
+  15% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  to {
+    transform: translate(var(--dx), var(--dy)) rotate(var(--spin));
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* City Ride pins. Plain elements, because MapLibre moves them itself. */
+.city-pin { display: flex; flex-direction: column-reverse; align-items: center; gap: 4px; --pin: var(--color-brand-deep); }
+.city-pin-dineout { --pin: #0c7a50; }
+.city-pin::after { content: ""; width: 26px; height: 26px; border: 4px solid #fff; border-radius: 50% 50% 50% 0; background: radial-gradient(circle at center, #fff 27%, var(--pin) 30%); transform: rotate(-45deg); box-shadow: -3px 3px 8px rgb(60 25 5 / 0.4); margin-bottom: 5px; }
+.city-pin { flex-direction: column; }
+.city-gate { padding-bottom: 26px; }
+.city-pin span, .city-gate span { font-family: "Plus Jakarta Sans Variable", sans-serif; border-radius: 10px; padding: 3px 10px; font-size: 16px; font-weight: 700; white-space: nowrap; box-shadow: var(--shadow-card); background: #fff; color: var(--color-ink); }
+.city-pin[data-named="false"] span { display: none; }
+.city-pin[data-near="true"] span { background: var(--pin); color: #fff; }
+.city-gate span { background: var(--color-ink); color: #fff; }

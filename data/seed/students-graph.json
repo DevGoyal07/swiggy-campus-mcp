@@ -1,0 +1,94 @@
+{
+  "_note": "Seeds the students and order_mates_graph tables (CLAUDE.md v2.0 Section 5). budget_default_paise is integer paise (12000 = Rs 120). The signed session cookie defaults to stu_arjun on first visit (Section 4.3).",
+  "students": [
+    {
+      "id": "stu_arjun",
+      "name": "Arjun",
+      "hostel_id": "jamuna",
+      "floor": 2,
+      "budget_default_paise": 12000,
+      "dietary_pref": "NON_VEG",
+      "equipment": "ELECTRIC_KETTLE",
+      "schedule_json": { "classes": [{ "day": "Fri", "ends": "14:00", "label": "Lab till 2" }], "typical_order_windows": ["13:30", "21:30"] }
+    },
+    {
+      "id": "stu_devansh",
+      "name": "Devansh",
+      "hostel_id": "jamuna",
+      "floor": 2,
+      "budget_default_paise": 15000,
+      "dietary_pref": "VEG",
+      "equipment": "NONE",
+      "schedule_json": { "classes": [{ "day": "Fri", "ends": "15:00", "label": "Tutorial till 3" }], "typical_order_windows": ["20:00", "23:30"] }
+    },
+    {
+      "id": "stu_kriti",
+      "name": "Kriti",
+      "hostel_id": "sindhu",
+      "floor": 3,
+      "budget_default_paise": 14000,
+      "dietary_pref": "VEG",
+      "equipment": "ELECTRIC_KETTLE",
+      "schedule_json": { "classes": [{ "day": "Fri", "ends": "17:00", "label": "Lab till 5" }], "typical_order_windows": ["13:00", "22:00"] }
+    },
+    {
+      "id": "stu_rahul",
+      "name": "Rahul",
+      "hostel_id": "jamuna",
+      "floor": 3,
+      "budget_default_paise": 10000,
+      "dietary_pref": "NON_VEG",
+      "equipment": "NONE",
+      "schedule_json": { "classes": [], "typical_order_windows": ["21:00"] }
+    },
+    {
+      "id": "stu_garvit",
+      "name": "Garvit",
+      "hostel_id": "ganga",
+      "floor": 2,
+      "budget_default_paise": 13000,
+      "dietary_pref": "EGGETARIAN",
+      "equipment": "ELECTRIC_KETTLE",
+      "schedule_json": { "classes": [], "typical_order_windows": ["22:30"] }
+    },
+    {
+      "id": "stu_divyansh",
+      "name": "Divyansh",
+      "hostel_id": "jamuna",
+      "floor": 2,
+      "budget_default_paise": 16000,
+      "dietary_pref": "NON_VEG",
+      "equipment": "NONE",
+      "schedule_json": { "classes": [], "typical_order_windows": ["20:30", "23:00"] }
+    },
+    {
+      "id": "stu_meera",
+      "name": "Meera",
+      "hostel_id": "sindhu",
+      "floor": 3,
+      "budget_default_paise": 12000,
+      "dietary_pref": "VEG",
+      "equipment": "NONE",
+      "schedule_json": { "classes": [], "typical_order_windows": ["13:30", "21:30"] }
+    },
+    {
+      "id": "stu_aditya",
+      "name": "Aditya",
+      "hostel_id": "ganga",
+      "floor": 2,
+      "budget_default_paise": 11000,
+      "dietary_pref": "NON_VEG",
+      "equipment": "ELECTRIC_KETTLE",
+      "schedule_json": { "classes": [], "typical_order_windows": ["22:00"] }
+    }
+  ],
+  "order_mates_graph": [
+    { "id": "om_arjun_devansh", "student_id": "stu_arjun", "mate_id": "stu_devansh", "shared_orders_count": 14, "last_ordered_together": "2026-12-15", "usual_craving_tag": "biryani" },
+    { "id": "om_arjun_rahul", "student_id": "stu_arjun", "mate_id": "stu_rahul", "shared_orders_count": 9, "last_ordered_together": "2026-12-16", "usual_craving_tag": "shawarma" },
+    { "id": "om_arjun_divyansh", "student_id": "stu_arjun", "mate_id": "stu_divyansh", "shared_orders_count": 6, "last_ordered_together": "2026-12-12", "usual_craving_tag": "pizza" },
+    { "id": "om_arjun_garvit", "student_id": "stu_arjun", "mate_id": "stu_garvit", "shared_orders_count": 4, "last_ordered_together": "2026-12-10", "usual_craving_tag": "noodles" },
+    { "id": "om_devansh_rahul", "student_id": "stu_devansh", "mate_id": "stu_rahul", "shared_orders_count": 7, "last_ordered_together": "2026-12-14", "usual_craving_tag": "paratha" },
+    { "id": "om_kriti_meera", "student_id": "stu_kriti", "mate_id": "stu_meera", "shared_orders_count": 11, "last_ordered_together": "2026-12-16", "usual_craving_tag": "dosa" },
+    { "id": "om_garvit_aditya", "student_id": "stu_garvit", "mate_id": "stu_aditya", "shared_orders_count": 8, "last_ordered_together": "2026-12-15", "usual_craving_tag": "rolls" }
+  ]
+}

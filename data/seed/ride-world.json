@@ -1,0 +1,36 @@
+{
+  "_note": "Schematic sample-area layout for RIDE mode (CLAUDE.md v2.1 Addendum Sections 11-12). schematicXY are world units (not real meters); lat/lng are the real anchors for reference. Positions are for playability; venue DATA is fetched live from Swiggy MCP on approach using merchantHint, with REPLAYED fixtures in HYBRID mode. book_table stays blocked for DINEOUT kinds.",
+  "world": {
+    "campus_name": "IIT Madras (sample area)",
+    "center_lat": 12.9915,
+    "center_lng": 80.2337,
+    "bounds": { "minX": -800, "maxX": 800, "minZ": -800, "maxZ": 800 },
+    "spawn": { "label": "IITM Main Gate", "schematicXY": [0, 700], "lat": 12.9915, "lng": 80.2337, "heading_deg": 180 },
+    "ground_theme": "campus_green_with_city_edge"
+  },
+  "roads": [
+    { "id": "r_delhi_ave", "name": "Delhi Avenue", "points": [[0, 700], [0, 400], [0, 100], [0, -200]] },
+    { "id": "r_bonn_ave", "name": "Bonn Avenue", "points": [[0, 100], [-300, 100], [-520, 160]] },
+    { "id": "r_gaj_ave", "name": "Gajendra Circle link", "points": [[0, 100], [300, 100], [520, 60]] },
+    { "id": "r_taramani_gate", "name": "Taramani Gate Rd", "points": [[0, -200], [250, -350], [520, -520]] },
+    { "id": "r_city_strip", "name": "Dineout Strip (Taramani / Adyar edge)", "points": [[520, -520], [650, -300], [700, 0], [620, 300]] }
+  ],
+  "venues": [
+    { "venueId": "ccd_iitm", "kind": "FOOD", "name": "Cafe Coffee Day (IITM)", "merchantHint": "Cafe Coffee Day Taramani Chennai", "schematicXY": [26, 140], "approachRadius": 34, "lat": 12.9908, "lng": 80.2335 },
+    { "venueId": "zaitoon", "kind": "FOOD", "name": "Zaitoon", "merchantHint": "Zaitoon Taramani Chennai", "schematicXY": [-120, 126], "approachRadius": 34, "lat": 12.9896, "lng": 80.2321 },
+    { "venueId": "london_waffle", "kind": "FOOD", "name": "London Waffle Co.", "merchantHint": "London Waffle Chennai", "schematicXY": [150, 76], "approachRadius": 30, "lat": 12.9900, "lng": 80.2350 },
+    { "venueId": "dominos_iitm", "kind": "FOOD", "name": "Domino's Pizza", "merchantId": "1409182", "merchantHint": "Domino's Pizza IIT Madras Campus", "schematicXY": [-80, 76], "approachRadius": 30, "lat": 12.9915, "lng": 80.2337 },
+    { "venueId": "pizza_dough", "kind": "DINEOUT", "name": "Pizza Dough", "merchantHint": "Pizza Dough Taramani Chennai", "schematicXY": [581, -467], "approachRadius": 40, "lat": 12.9860, "lng": 80.2410 },
+    { "venueId": "anandha_vilas", "kind": "DINEOUT", "name": "Anandha Vilas", "merchantHint": "Anandha Vilas Perungudi Chennai", "schematicXY": [696, -184], "approachRadius": 40, "lat": 12.9700, "lng": 80.2430 },
+    { "venueId": "living_room", "kind": "DINEOUT", "name": "The Living Room", "merchantHint": "The Living Room Adyar Chennai", "schematicXY": [669, 217], "approachRadius": 40, "lat": 13.0012, "lng": 80.2565 }
+  ],
+  "hostels": [
+    { "venueId": "jamuna", "kind": "HOSTEL", "hostel_id": "jamuna", "schematicXY": [-360, 80], "approachRadius": 44, "drop_point_id": "dp_jamuna_gate" },
+    { "venueId": "ganga", "kind": "HOSTEL", "hostel_id": "ganga", "schematicXY": [-460, 120], "approachRadius": 44, "drop_point_id": "dp_ganga_gate" },
+    { "venueId": "sindhu", "kind": "HOSTEL", "hostel_id": "sindhu", "schematicXY": [-550, 178], "approachRadius": 44, "drop_point_id": "dp_sindhu_gate" }
+  ],
+  "lockers": [
+    { "venueId": "locker_main_gate", "kind": "LOCKER", "locker_id": "locker_main_gate", "schematicXY": [22, 620], "approachRadius": 36 },
+    { "venueId": "locker_himalaya", "kind": "LOCKER", "locker_id": "locker_himalaya", "schematicXY": [-300, 76], "approachRadius": 36 }
+  ]
+}

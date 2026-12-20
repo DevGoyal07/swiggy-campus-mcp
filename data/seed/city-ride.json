@@ -1,0 +1,23 @@
+{
+  "_note": "Real positions from OpenStreetMap (2026-12-18). Swiggy's recordings carry no coordinates, so each pin is the OpenStreetMap place whose name and area match the Swiggy listing (osmName). Restaurants without a clear match are left out. searchQuery is the recorded search that returns the listing; menuQuery is null where no menu was recorded.",
+  "origin": [80.24, 12.985],
+  "bounds": { "west": 80.212, "south": 12.955, "east": 80.268, "north": 13.013 },
+  "gates": [
+    { "id": "main", "name": "Main Gate", "lat": 13.0064, "lng": 80.2426, "bearing": 95 },
+    { "id": "velachery", "name": "Velachery Gate", "lat": 12.98792, "lng": 80.22316, "bearing": 160 },
+    { "id": "taramani", "name": "Taramani Gate", "lat": 12.98434, "lng": 80.23879, "bearing": 60 }
+  ],
+  "venues": [
+    { "venueId": "city_anjappar", "kind": "FOOD", "name": "Anjappar", "merchantId": "5688", "searchQuery": "biryani", "menuQuery": "biryani", "osmName": "Anjappar", "lat": 13.00657, "lng": 80.25084 },
+    { "venueId": "city_sangeetha", "kind": "FOOD", "name": "Sangeetha Veg", "merchantId": "14835", "searchQuery": "dosa", "menuQuery": "dosa", "osmName": "Sangeeta", "lat": 13.00709, "lng": 80.25008 },
+    { "venueId": "city_ratna", "kind": "FOOD", "name": "Ratna Cafe", "merchantId": "122900", "searchQuery": "dosa", "menuQuery": "dosa", "osmName": "Ratna cafe", "lat": 13.00795, "lng": 80.2594 },
+    { "venueId": "city_a2b", "kind": "FOOD", "name": "Adyar Ananda Bhavan", "merchantId": "13480", "searchQuery": "dosa", "menuQuery": null, "osmName": "Adyar Ananda Bhavan", "lat": 13.00534, "lng": 80.25743 },
+    { "venueId": "city_ccd", "kind": "FOOD", "name": "Cafe Coffee Day", "merchantId": "19145", "searchQuery": "Cafe Coffee Day", "menuQuery": "coffee", "osmName": "Cafe Coffee Day", "lat": 12.99987, "lng": 80.25185 },
+    { "venueId": "city_ombc", "kind": "FOOD", "name": "Old Madras Baking Company", "merchantId": "50141", "searchQuery": "Cafe Coffee Day", "menuQuery": null, "osmName": "Old Madras Baking Company", "lat": 13.00357, "lng": 80.25453 },
+    { "venueId": "city_erode", "kind": "FOOD", "name": "Erode Amman Mess", "merchantId": "269327", "searchQuery": "biryani", "menuQuery": null, "osmName": "Erodu Amman Mess", "lat": 12.99665, "lng": 80.25564 },
+    { "venueId": "city_dominos", "kind": "FOOD", "name": "Domino's, IIT Madras", "merchantId": "1409182", "searchQuery": "Domino's Pizza", "menuQuery": "pizza", "osmName": "Domino's", "lat": 12.99243, "lng": 80.23064 },
+    { "venueId": "city_mathsya", "kind": "DINEOUT", "name": "Mathsya", "merchantId": "84450", "searchQuery": "Adyar", "menuQuery": null, "osmName": "Mathsya", "lat": 13.00694, "lng": 80.25412 },
+    { "venueId": "city_bait", "kind": "DINEOUT", "name": "Bait Al Mandi", "merchantId": "1400684", "searchQuery": "Adyar", "menuQuery": null, "osmName": "Bait Al Mandi", "lat": 12.98928, "lng": 80.25617 },
+    { "venueId": "city_dominos_dineout", "kind": "DINEOUT", "name": "Domino's, Taramani", "merchantId": "857751", "searchQuery": "Domino's Pizza", "menuQuery": null, "osmName": "Domino's", "lat": 12.98125, "lng": 80.2296 }
+  ]
+}

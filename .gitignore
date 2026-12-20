@@ -1,0 +1,38 @@
+# dependencies & build
+/node_modules
+/.next
+/out
+/build
+
+# secrets & env
+.env
+.env.*
+!.env.example
+.auth
+.auth/
+*.auth
+
+# local data / database
+/data/*.db
+*.db
+*.sqlite
+
+# design references (held personal screenshots)
+/design-refs
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# additions: live database sidecar files, the dev build, and generated files
+*.db-wal
+*.db-shm
+*.db-journal
+/data/pending-cart-fee.json
+/.next-dev
+/coverage
+/test-results
+/playwright-report
+*.tsbuildinfo
+next-env.d.ts
+env.download
