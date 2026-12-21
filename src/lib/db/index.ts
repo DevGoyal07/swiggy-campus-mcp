@@ -3,6 +3,7 @@ import { dirname, resolve } from "node:path";
 import Database from "better-sqlite3";
 import { drizzle, type BetterSQLite3Database } from "drizzle-orm/better-sqlite3";
 import { migrate } from "drizzle-orm/better-sqlite3/migrator";
+import { currentSandbox } from "../runtime/public-demo";
 import { singleton } from "../runtime/singletons";
 import * as schema from "./schema";
 import { seed } from "./seed";
@@ -33,5 +34,7 @@ export function openDatabase(file: string): { db: Db; sqlite: Database.Database 
 }
 
 export const getDb = (): Db =>
-  // The override lets automated checks use a throwaway database.
-  singleton("db", () => openDatabase(resolve(process.cwd(), process.env.SWIGGY_CAMPUS_DB || "data/swiggy-campus.db"))).db;
+  // A hosted-demo visitor gets a campus in memory. The override lets automated checks use a throwaway database.
+  singleton("db", () =>
+    openDatabase(currentSandbox() ? ":memory:" : resolve(process.cwd(), process.env.SWIGGY_CAMPUS_DB || "data/swiggy-campus.db")),
+  ).db;

@@ -3,4 +3,4 @@
  * set by hand: ENABLE_REAL_ORDERS=true and DEMO_RECORDING=false. Missing means off.
  */
 export const realOrdersEnabled = (env: Record<string, string | undefined> = process.env): boolean =>
-  env.ENABLE_REAL_ORDERS === "true" && env.DEMO_RECORDING === "false" && env.MCP_MODE !== "replay";
+  env.ENABLE_REAL_ORDERS === "true" && env.DEMO_RECORDING === "false" && env.MCP_MODE !== "replay" && env.PUBLIC_DEMO !== "true";

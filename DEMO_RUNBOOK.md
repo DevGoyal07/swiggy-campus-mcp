@@ -41,10 +41,12 @@ These apply to the narration, captions, titles, thumbnails and video description
 
    | Figure | What it is |
    | :--- | :--- |
-   | ₹38.93 | Real Swiggy taxes and charges on one cart, on which Swiggy had waived the ₹60 delivery. **Never call it a delivery fee** |
-   | ₹9.74 | That ₹38.93 split four ways: the real charge per person |
+   | **₹38.93** | Real Swiggy taxes and charges on one cart, on which Swiggy had waived the ₹60 delivery |
+   | **₹9.74** | That ₹38.93 split four ways |
    | ₹5 | The campus price per person in a pool of four |
-   | ₹4.74 | The gap. It is a **modeled** subsidy, funded by batch commission plus student ad/sampling revenue |
+   | **₹4.74** | The modeled subsidy each: ₹9.74 less the ₹5 campus price |
+
+   The ₹4.74 gap is **subsidized by batch commission + student ad/sampling revenue**.
 
    **Never call the gap, or the ₹5, a batching saving.**
 6. **Nothing is really ordered, paid, booked, delivered or sent.** Payments, friends joining, notifications, dispatch, the locker and the floor plan are simulated.

@@ -39,5 +39,6 @@ export class GeminiRanker implements Ranker {
 /** Null means the built-in order is used, so the concierge also works without Gemini. */
 export function getRanker(): Ranker | null {
   const key = process.env.GEMINI_API_KEY;
-  return key && process.env.CONCIERGE_RANKER !== "code" ? new GeminiRanker(key) : null;
+  // The hosted demo always uses the built-in order, so it needs no key.
+  return key && process.env.CONCIERGE_RANKER !== "code" && process.env.PUBLIC_DEMO !== "true" ? new GeminiRanker(key) : null;
 }

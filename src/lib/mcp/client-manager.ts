@@ -5,6 +5,7 @@ import { getDb, type Db } from "../db/index";
 import { mcpTelemetryLogs, mcpToolCatalog } from "../db/schema";
 import { getItemCatalog, type ItemCatalog } from "../domain/item-catalog";
 import { realOrdersEnabled } from "../domain/real-orders";
+import { isPublicDemo } from "../runtime/public-demo";
 import { singleton } from "../runtime/singletons";
 import { collectPrivateValues, redact, REDACTED } from "../security/redactor";
 import { getEventBus, type EventBus } from "./event-bus";
@@ -359,6 +360,6 @@ export const getMcpManager = (): McpManager =>
     const db = getDb();
     const bus = getEventBus();
     return new McpManager({
-      db, bus, tokens: new TokenStore(db, bus), fixtures: getFixtureStore(), items: getItemCatalog(), replayOnly: process.env.MCP_MODE === "replay",
+      db, bus, tokens: new TokenStore(db, bus), fixtures: getFixtureStore(), items: getItemCatalog(), replayOnly: process.env.MCP_MODE === "replay" || isPublicDemo(),
     });
   });

@@ -1,5 +1,6 @@
 import { MapPin } from "lucide-react";
 import Link from "next/link";
+import { canLogIn } from "../lib/client/format";
 import { actions, useCampus } from "../lib/client/store";
 import type { Scenario } from "../lib/client/types";
 import { Badge } from "./Badge";
@@ -44,7 +45,7 @@ export function TopBar() {
               <li className="font-medium text-ink-3">MCP tools</li>
             </ul>
             {status.mode === "LIVE" ? <Badge tone="LIVE" /> : <Badge tone="REPLAYED">REPLAYED DATA</Badge>}
-            {!status.replayOnly && !status.servers.food.connected && (
+            {!status.replayOnly && !status.servers.food.connected && canLogIn() && (
               <a href="/api/auth/connect/food" className="font-bold text-ink underline underline-offset-4">Log in to Swiggy</a>
             )}
           </>

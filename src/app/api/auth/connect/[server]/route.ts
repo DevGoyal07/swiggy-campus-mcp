@@ -3,14 +3,20 @@ import { handle } from "../../../../../lib/http";
 import { getCallbackListener } from "../../../../../lib/mcp/callback-listener";
 import { getMcpManager } from "../../../../../lib/mcp/client-manager";
 import { isMcpServer } from "../../../../../lib/mcp/servers";
+import { isPublicDemo } from "../../../../../lib/runtime/public-demo";
 import { setOAuthState } from "../../../../../lib/security/session";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-export const GET = (_request: Request, { params }: { params: Promise<{ server: string }> }) =>
+export const GET = (request: Request, { params }: { params: Promise<{ server: string }> }) =>
   handle(async () => {
     const { server } = await params;
+    // Swiggy only sends logins back to this computer, so a hosted copy never starts one.
+    const host = (request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? "").replace(/:\d+$/, "");
+    if (isPublicDemo() || !["localhost", "127.0.0.1"].includes(host)) {
+      throw new DomainError("HOSTED_DEMO", "This hosted demo uses recorded Swiggy data. Swiggy login works only on a local copy.", 409);
+    }
     if (!isMcpServer(server)) throw new DomainError("UNKNOWN_SERVER", "Choose food, im or dineout.", 404);
     const manager = getMcpManager();
     if (manager.replayOnly) throw new DomainError("REPLAY_MODE", "Swiggy login is off while MCP_MODE=replay.", 409);

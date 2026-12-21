@@ -1,9 +1,12 @@
 import { getEventBus } from "../../../lib/mcp/event-bus";
+import { inVisitorCampus } from "../../../lib/runtime/visitor";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-export function GET(request: Request): Response {
+export const GET = (request: Request): Promise<Response> => inVisitorCampus(() => stream(request));
+
+function stream(request: Request): Response {
   const encoder = new TextEncoder();
   let stop = () => {};
   const stream = new ReadableStream<Uint8Array>({

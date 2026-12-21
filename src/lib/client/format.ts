@@ -12,3 +12,6 @@ export const dayLabel = (date: string): string =>
 
 export const clockIst = (iso: string): string =>
   new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", second: "2-digit" }).format(new Date(iso));
+
+/** Swiggy sends logins back only to this computer, so a hosted copy never offers one. */
+export const canLogIn = (): boolean => typeof window !== "undefined" && ["localhost", "127.0.0.1"].includes(window.location.hostname);

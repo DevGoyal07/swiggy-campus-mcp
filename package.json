@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": "22.16.0"
+  },
   "scripts": {
     "typecheck": "tsc --noEmit",
     "fixtures:record": "tsx scripts/record-fixtures.ts",
@@ -11,6 +14,8 @@
     "build": "next build",
     "start": "next start -H localhost -p 3000",
     "demo": "node scripts/demo.mjs",
+    "build:public": "node scripts/build-public.mjs",
+    "serve": "node scripts/serve.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "db:generate": "drizzle-kit generate"

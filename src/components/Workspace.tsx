@@ -2,6 +2,7 @@
 
 import { X } from "lucide-react";
 import { useEffect } from "react";
+import { canLogIn } from "../lib/client/format";
 import { actions, connectEvents, useCampus } from "../lib/client/store";
 import { CityShell } from "./city/CityShell";
 import { ConciergeChat } from "./concierge/ConciergeChat";
@@ -22,7 +23,7 @@ export function Workspace() {
   return (
     <div className={`flex flex-col ${riding ? "h-dvh" : "min-h-screen xl:h-screen"}`}>
       {!riding && <TopBar />}
-      {loginEnded && (
+      {loginEnded && canLogIn() && (
         <div role="alert" className="flex items-center justify-center gap-4 bg-ink px-4 py-2.5 text-[15px] font-semibold text-white">
           Your Swiggy login has ended. Recorded results are being used until you log in again.
           <a href="/api/auth/connect/food" className="rounded-full bg-white px-4 py-1 font-bold text-ink">Log in to Swiggy</a>
