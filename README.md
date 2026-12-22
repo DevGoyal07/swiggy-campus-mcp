@@ -3,6 +3,7 @@
 Hostel-mates pool their orders, share one delivery, and collect it from a gate locker. An AI concierge finds the food through Swiggy's MCP servers.
 
 > **Concept prototype** for Swiggy Food for Thought 2.0, set at IIT Madras. Not an official Swiggy product.
+Prototype link: https://web-production-d07f1276.up.railway.app/
 
 ## What it does
 
